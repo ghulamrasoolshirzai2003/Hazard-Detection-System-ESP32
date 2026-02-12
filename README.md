@@ -35,6 +35,4 @@ The system utilizes a "Prioritized Alert" model to ensure that environmental haz
 ---
 
 ## 👨‍💻 Developed By
-**Ghulam Rasool Shirzai** 
-* **Portfolio:** [ghulam-portfolio.web.app](https://ghulam-portfolio.web.app)
-* **LinkedIn:** [Ghulam Rasool Shirzai](https://linkedin.com/in/ghulam-rasool-shirzai-13a6b4387)
+**Ghulam Rasool Shirzai** [Portfolio](https://ghulam-portfolio.web.app) | [LinkedIn](https://linkedin.com/in/ghulam-rasool-shirzai-13a6b4387)
